@@ -27,7 +27,7 @@ This project is a part of learning BullMQ which uses for background works. This 
   bun install && bun start
   ```
 
-  second terminal
+  Second terminal
   ```bash
   bun run worker
   ```
