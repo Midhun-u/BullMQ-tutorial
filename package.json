@@ -1,0 +1,16 @@
+{
+  "name": "bullmq-tutorial",
+  "scripts": {
+    "dev": "bun run --hot ./index.ts",
+    "start": "bun ./index.ts",
+    "worker": "bun --hot ./src/worker/worker.ts"
+  },
+  "dependencies": {
+    "bullmq": "^5.66.4",
+    "hono": "^4.11.3",
+    "ioredis": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
